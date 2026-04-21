@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Overwatch Hero</title>
+    <link rel="icon" type="image/svg+xml" href="overwatch_logo_round.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-layout">
+            <div class="left-panel">
+                <div class="header">
+                    <img src="overwatch_logo_round.svg" alt="Overwatch Logo">
+                    <h1>Guess the Overwatch Hero</h1>
+                </div>
+
+                <div class="game-info">
+                    <button id="resetBtn">New Game</button>
+                </div>
+
+                <div class="secret-character-wrapper">
+                    <div id="secretCharacter" class="secret-character">
+                        <h2>Your Secret Hero</h2>
+                        <div id="secretDisplay"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="characters-grid" id="charactersGrid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
